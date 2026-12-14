@@ -11,7 +11,7 @@ I enjoy working across different areas of software development, including:
 - Python — my main language for tools, automation, and backend projects
 - JavaScript / Web technologies — especially for modern interfaces and applications
 - C# / .NET — desktop applications and Windows development
-- C / C++ — low-level programming and learning how things work under the hood
+- C / C++ — low-level programming
 
 I'm also interested in game development, networking, self-hosting, and experimenting with new technologies.
 
